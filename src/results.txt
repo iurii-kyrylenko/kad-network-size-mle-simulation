@@ -1,0 +1,89 @@
+n_nodes = 25; k = 8; n_lookups = 10
+var_min = 0.00850; var = 0.00945; std_dev = 0.09724; bias = 0.03133
+
+n_nodes = 25; k = 20; n_lookups = 10
+var_min = 0.00100; var = 0.00116; std_dev = 0.03412; bias = 0.02342
+
+n_nodes = 25; k = 8; n_lookups = 20
+var_min = 0.00425; var = 0.00452; std_dev = 0.06723; bias = 0.02612
+
+n_nodes = 25; k = 20; n_lookups = 20
+var_min = 0.00050; var = 0.00058; std_dev = 0.02405; bias = 0.02203
+
+n_nodes = 25; k = 8; n_lookups = 40
+var_min = 0.00212; var = 0.00226; std_dev = 0.04753; bias = 0.02262
+
+n_nodes = 25; k = 20; n_lookups = 40
+var_min = 0.00025; var = 0.00027; std_dev = 0.01655; bias = 0.02105
+
+n_nodes = 100; k = 8; n_lookups = 10
+var_min = 0.01150; var = 0.01245; std_dev = 0.11158; bias = 0.01788
+
+n_nodes = 100; k = 20; n_lookups = 10
+var_min = 0.00400; var = 0.00423; std_dev = 0.06502; bias = 0.00980
+
+n_nodes = 100; k = 8; n_lookups = 20
+var_min = 0.00575; var = 0.00604; std_dev = 0.07773; bias = 0.01165
+
+n_nodes = 100; k = 20; n_lookups = 20
+var_min = 0.00200; var = 0.00207; std_dev = 0.04552; bias = 0.00778
+
+n_nodes = 100; k = 8; n_lookups = 40
+var_min = 0.00287; var = 0.00293; std_dev = 0.05410; bias = 0.00833
+
+n_nodes = 100; k = 20; n_lookups = 40
+var_min = 0.00100; var = 0.00101; std_dev = 0.03180; bias = 0.00619
+
+n_nodes = 1000; k = 8; n_lookups = 10
+var_min = 0.01240; var = 0.01315; std_dev = 0.11468; bias = 0.01500
+
+n_nodes = 1000; k = 20; n_lookups = 10
+var_min = 0.00490; var = 0.00498; std_dev = 0.07056; bias = 0.00676
+
+n_nodes = 1000; k = 8; n_lookups = 20
+var_min = 0.00620; var = 0.00636; std_dev = 0.07973; bias = 0.00590
+
+n_nodes = 1000; k = 20; n_lookups = 20
+var_min = 0.00245; var = 0.00245; std_dev = 0.04952; bias = 0.00229
+
+n_nodes = 1000; k = 8; n_lookups = 40
+var_min = 0.00310; var = 0.00315; std_dev = 0.05613; bias = 0.00372
+
+n_nodes = 1000; k = 20; n_lookups = 40
+var_min = 0.00122; var = 0.00127; std_dev = 0.03563; bias = 0.00147
+
+n_nodes = 10000; k = 8; n_lookups = 10
+var_min = 0.01249; var = 0.01312; std_dev = 0.11453; bias = 0.01214
+
+n_nodes = 10000; k = 20; n_lookups = 10
+var_min = 0.00499; var = 0.00505; std_dev = 0.07106; bias = 0.00494
+
+n_nodes = 10000; k = 8; n_lookups = 20
+var_min = 0.00624; var = 0.00634; std_dev = 0.07961; bias = 0.00556
+
+n_nodes = 10000; k = 20; n_lookups = 20
+var_min = 0.00249; var = 0.00247; std_dev = 0.04966; bias = 0.00243
+
+n_nodes = 10000; k = 8; n_lookups = 40
+var_min = 0.00312; var = 0.00319; std_dev = 0.05646; bias = 0.00408
+
+n_nodes = 10000; k = 20; n_lookups = 40
+var_min = 0.00125; var = 0.00124; std_dev = 0.03526; bias = 0.00117
+
+n_nodes = 100000; k = 8; n_lookups = 10
+var_min = 0.01250; var = 0.01305; std_dev = 0.11422; bias = 0.01307
+
+n_nodes = 100000; k = 20; n_lookups = 10
+var_min = 0.00500; var = 0.00512; std_dev = 0.07159; bias = 0.00440
+
+n_nodes = 100000; k = 8; n_lookups = 20
+var_min = 0.00625; var = 0.00644; std_dev = 0.08027; bias = 0.00533
+
+n_nodes = 100000; k = 20; n_lookups = 20
+var_min = 0.00250; var = 0.00250; std_dev = 0.05000; bias = 0.00250
+
+n_nodes = 100000; k = 8; n_lookups = 40
+var_min = 0.00312; var = 0.00317; std_dev = 0.05632; bias = 0.00290
+
+n_nodes = 100000; k = 20; n_lookups = 40
+var_min = 0.00125; var = 0.00125; std_dev = 0.03538; bias = 0.00143

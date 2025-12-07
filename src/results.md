@@ -1,0 +1,18 @@
+| $N,\ k\ \backslash \ n$ | $n=25$ | $n=100$ | $n=1,000$ | $n=10,000$ | $n=100,000$ |
+|:--|--:|--:|--:|--:|--:|
+$N=10, \newline k=8$ | $\sigma^2_{min}=0.00850 \newline \sigma^2=0.00945 \newline \sigma=0.09724 \newline bias=0.03133$ | $\sigma^2_{min}=0.01150 \newline \sigma^2=0.01245 \newline \sigma=0.11158 \newline bias=0.01788$ | $\sigma^2_{min}=0.01240 \newline \sigma^2=0.01315 \newline \sigma=0.11468 \newline bias=0.01500$ | $\sigma^2_{min}=0.01249 \newline \sigma^2=0.01312 \newline \sigma=0.11453 \newline bias=0.01214$ | $\sigma^2_{min}=0.01250 \newline \sigma^2=0.01305 \newline \sigma=0.11422 \newline bias=0.01307$
+$N=10, \newline k=20$ | $\sigma^2_{min}=0.00100 \newline \sigma^2=0.00116 \newline \sigma=0.03412 \newline bias=0.02342$ | $\sigma^2_{min}=0.00400 \newline \sigma^2=0.00423 \newline \sigma=0.06502 \newline bias=0.00980$ | $\sigma^2_{min}=0.00490 \newline \sigma^2=0.00498 \newline \sigma=0.07056 \newline bias=0.00676$ | $\sigma^2_{min}=0.00499 \newline \sigma^2=0.00505 \newline \sigma=0.07106 \newline bias=0.00494$ | $\sigma^2_{min}=0.00500 \newline \sigma^2=0.00512 \newline \sigma=0.07159 \newline bias=0.00440$
+$N=20, \newline k=8$ | $\sigma^2_{min}=0.00425 \newline \sigma^2=0.00452 \newline \sigma=0.06723 \newline bias=0.02612$ | $\sigma^2_{min}=0.00575 \newline \sigma^2=0.00604 \newline \sigma=0.07773 \newline bias=0.01165$ | $\sigma^2_{min}=0.00620 \newline \sigma^2=0.00636 \newline \sigma=0.07973 \newline bias=0.00590$ | $\sigma^2_{min}=0.00624 \newline \sigma^2=0.00634 \newline \sigma=0.07961 \newline bias=0.00556$ | $\sigma^2_{min}=0.00625 \newline \sigma^2=0.00644 \newline \sigma=0.08027 \newline bias=0.00533$
+$N=20, \newline k=20$ | $\sigma^2_{min}=0.00050 \newline \sigma^2=0.00058 \newline \sigma=0.02405 \newline bias=0.02203$ | $\sigma^2_{min}=0.00200 \newline \sigma^2=0.00207 \newline \sigma=0.04552 \newline bias=0.00778$ | $\sigma^2_{min}=0.00245 \newline \sigma^2=0.00245 \newline \sigma=0.04952 \newline bias=0.00229$ | $\sigma^2_{min}=0.00249 \newline \sigma^2=0.00247 \newline \sigma=0.04966 \newline bias=0.00243$ | $\sigma^2_{min}=0.00250 \newline \sigma^2=0.00250 \newline \sigma=0.05000 \newline bias=0.00250$
+$N=40, \newline k=8$ | $\sigma^2_{min}=0.00212 \newline \sigma^2=0.00226 \newline \sigma=0.04753 \newline bias=0.02262$ | $\sigma^2_{min}=0.00287 \newline \sigma^2=0.00293 \newline \sigma=0.05410 \newline bias=0.00833$ | $\sigma^2_{min}=0.00310 \newline \sigma^2=0.00315 \newline \sigma=0.05613 \newline bias=0.00372$ | $\sigma^2_{min}=0.00312 \newline \sigma^2=0.00319 \newline \sigma=0.05646 \newline bias=0.00408$ | $\sigma^2_{min}=0.00312 \newline \sigma^2=0.00317 \newline \sigma=0.05632 \newline bias=0.00290$
+$N=40, \newline k=20$ | $\sigma^2_{min}=0.00025 \newline \sigma^2=0.00027 \newline \sigma=0.01655 \newline bias=0.02105$ | $\sigma^2_{min}=0.00100 \newline \sigma^2=0.00101 \newline \sigma=0.03180 \newline bias=0.00619$ | $\sigma^2_{min}=0.00122 \newline \sigma^2=0.00127 \newline \sigma=0.03563 \newline bias=0.00147$ | $\sigma^2_{min}=0.00125 \newline \sigma^2=0.00124 \newline \sigma=0.03526 \newline bias=0.00117$ | $\sigma^2_{min}=0.00125 \newline \sigma^2=0.00125 \newline \sigma=0.03538 \newline bias=0.00143$
+
+$\hat{n} = \frac{k}{1 - \exp(\overline{L}_u)}$,
+where
+$\overline{L}_u = \frac{1}{N} \sum_{i=1}^{N} \ln(1 - x_i)$
+
+$\sigma^2_{min} = \text{Var}\left(\frac{\hat{n}}{n}\right)_{\min} \approx \frac{1}{N} \left( \frac{1}{k} - \frac{1}{n} \right)$
+
+<!-- ![drawing](https://ik-files.onrender.com/results.png){ width=50% } -->
+
+<!-- <img src="https://ik-files.onrender.com/results.png" alt="drawing" /> -->
